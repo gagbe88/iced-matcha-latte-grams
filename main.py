@@ -22,13 +22,13 @@ CANDIDATES = [
         "sweet_g": 8,
         "ice_g": 100,
         "text": (
-            "Whisk 4 g ceremonial matcha with 80 g of 80 C water, starting with "
-            "20 g to make a smooth paste, then whisk in the rest. Sift the matcha "
-            "first if it looks clumpy. Add 8 g honey while the bowl is still warm. "
-            "Fill a tall glass with 100 g ice, pour in 120 g cold whole milk, then "
-            "float the matcha on top and stir once. Tip: keep matcha to water at 1 "
-            "to 20 by weight, and never use boiling water, which turns the tea "
-            "bitter and flat."
+            "Sift 4 g ceremonial matcha into a bowl. Add 80 g water at 80 C, "
+            "starting with 20 g to make a smooth paste, then whisk in the rest "
+            "until frothy. Stir in 8 g honey while the bowl is warm. Fill a tall "
+            "glass with 100 g ice, pour in 120 g cold whole milk, then float the "
+            "matcha on top and stir once. Tip: the 1 to 20 matcha to water ratio is "
+            "deliberate, since melting ice will thin the drink, and boiling water "
+            "turns it bitter."
         ),
     },
     {
